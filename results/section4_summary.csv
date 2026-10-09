@@ -1,0 +1,12 @@
+q_plus_individual,lhs_inf,rhs,equal,test,F,q_minus_individual,lhs_min,q_minus_Lambda1,q_minus_Lambda2,q_minus_max,pass_q1,pass_q2,pass_qmax
+"['0', '0', '0']",0.0,0.0,True,Prop4.1_right_inf,Dirac(0),,,,,,,,
+,,0.0,True,Prop4.1_left_min,Dirac(0),"['0', '0', '0']",0.0,,,,,,
+"['0', '0', '1']",0.0,0.0,True,Prop4.1_right_inf,"Bernoulli(0,1/3)",,,,,,,,
+,,0.0,True,Prop4.1_left_min,"Bernoulli(0,1/3)","['0', '0', '1']",0.0,,,,,,
+"['1/4', '1/2', '3/4']",0.25,0.25,True,Prop4.1_right_inf,"Uniform[0,1]",,,,,,,,
+,,0.25,True,Prop4.1_left_min,"Uniform[0,1]","['1/4', '1/2', '3/4']",0.25,,,,,,
+"['0', '0']",0.0,0.0,True,Prop4.1_right_nconst,Dirac(0),,,,,,,,
+,,0.0,True,Prop4.1_left_nconst,Dirac(0),"['0', '0']",0.0,,,,,,
+"['1/4', '9/10']",0.25,0.25,True,Prop4.1_right_nconst,"Uniform[0,1]",,,,,,,,
+,,0.25,True,Prop4.1_left_nconst,"Uniform[0,1]","['1/4', '9/10']",0.25,,,,,,
+,,,,Example4.2,,,,1/4,1/4,3/4,True,True,True

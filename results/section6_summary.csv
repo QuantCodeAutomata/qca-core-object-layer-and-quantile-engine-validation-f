@@ -1,0 +1,4 @@
+experiment,lambda,all_pass,eta_0,eta_1,eta_2,q_minus,q_plus,unique,in_domain,all_delta_nonneg
+Prop6.1_CxLS_left,Lambda=1/2,True,"{'eta': 0.25, 'q_minus_H': Fraction(1, 2), 'cxls_holds': True}","{'eta': 0.5, 'q_minus_H': Fraction(1, 2), 'cxls_holds': True}","{'eta': 0.75, 'q_minus_H': Fraction(1, 2), 'cxls_holds': True}",,,,,
+Prop6.1_CxLS_left_step,step,True,,,,,,,,
+Thm6.7_elicitability,,,,,,1/2,1/2,True,True,True

@@ -1,0 +1,8 @@
+experiment,epsilon,q_minus,expected,right_lsc,pass,N0_true,N0_hat
+Example_3.4,0.5,0,0,True,True,,
+Example_3.4,0.6,1,1,False,True,,
+Example_3.4,0.8,1,1,False,True,,
+Example_3.4,1.0,1,1,False,True,,
+Prop_3.3_N0,,,,,True,1,1
+Prop_3.3_reconstruction,,,,,False,,
+Prop_3.5_reconstruction,,,,,False,,

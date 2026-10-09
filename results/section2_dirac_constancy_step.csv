@@ -1,0 +1,7 @@
+c,Lambda(c),q_minus,q_plus,qm_equals_c,qp_equals_c,lambda
+-2,0.75,-2,-2,True,True,Lambda=step
+-1,0.75,-1,-1,True,True,Lambda=step
+0,0.25,0,0,True,True,Lambda=step
+1/2,0.25,1/2,1/2,True,True,Lambda=step
+1,0.25,1,1,True,True,Lambda=step
+2,0.25,2,2,True,True,Lambda=step

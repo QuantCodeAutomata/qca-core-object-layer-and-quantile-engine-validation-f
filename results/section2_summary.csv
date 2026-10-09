@@ -1,0 +1,7 @@
+liminf_minus_inf,q_minus,q_plus,liminf_positive,qm_finite_below,qp_finite_below,lemma_holds,name,test,std_rep,liminf_plus_inf,liminf_less_than_1,qm_finite_above,qp_finite_above,attained,right_lsc,lemma_consistent
+3/10,0,0,True,True,True,True,lam_pos_dirac,finiteness_below,,,,,,,,
+0,-inf,0,False,False,True,False,lam_zero_tail_dirac,finiteness_below,,,,,,,,
+,1/2,1/2,,,,True,lam_std_dirac_half,finiteness_above,True,0,True,True,True,,,
+,0,inf,,,,False,lam_one_dirac,finiteness_above,True,1,False,True,False,,,
+,0,,,,,,rlsc_dirac0,attainment,True,,,,,True,True,True
+,0,,,,,,non_rlsc_bernoulli,attainment,True,,,,,True,False,False
